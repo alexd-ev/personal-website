@@ -10,7 +10,7 @@ INSERT INTO experience (
                            'V2 AI',
                            'AI Engineer Intern',
                            '2026-09',
-                           NULL,
+                           '2026-12',
                            'Building real-world agentic solutions and working through the Anthropic Claude certifications and its courses.'
                        ),
                        (
@@ -41,7 +41,7 @@ INSERT INTO education (
                           'Bachelor of Computer Science (Professional)',
                           'Advanced Computer Science',
                           '2024-03',
-                          NULL
+                          '2027-11'
                       ),
                       (
                           'Richmond High School',
