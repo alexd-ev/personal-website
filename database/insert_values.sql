@@ -38,7 +38,7 @@ INSERT INTO education (
                       )
                       VALUES (
                           'RMIT University',
-                          'Bachelor of Computer Science',
+                          'Bachelor of Computer Science (Professional)',
                           'Advanced Computer Science',
                           '2024-03',
                           NULL
@@ -161,7 +161,7 @@ INSERT INTO projects (
                          'Plan4Impact',
                          'Event planning web app focusing on sustainability',
                          'https://github.com/lieuryan/Plan4Impact',
-                         1
+                         2
                      );
 
 INSERT INTO projects (
@@ -283,6 +283,19 @@ INSERT INTO projects (
                          'https://github.com/Alex-D-4089452/garage-basic-feature-implementation',
                          1
                      );
+                     
+INSERT INTO projects (
+                         title,
+                         description,
+                         github_url,
+                         experience_id
+                     )
+                     VALUES (
+                         'AI Dojo Whitebelt',
+                         'Agentic solution for internet customers looking to buy a plan, where agent tools retrieve and write information',
+                         NULL,
+                         1
+                     );
 
 -- Skills Entries
 
@@ -347,7 +360,7 @@ INSERT INTO skills (
                        'Operating Systems'
                    ),
                    (
-                       'Ubuntu/Kali',
+                       'Linux',
                        'Operating Systems'
                    ),
                    (
@@ -457,6 +470,14 @@ INSERT INTO skills (
                    (
                        'Vercel',
                        'Cloud Computing'
+                   ),
+                   (
+                       'Claude API',
+                       'Artificial Intelligence'
+                   ),
+                   (
+                       'Agent Tools',
+                       'Artificial Intelligence'
                    );
 
 -- Project-Skills Junction Entries
@@ -1948,6 +1969,78 @@ INSERT INTO project_skills (
                            (
                                31,
                                41
+                           ),
+                           (
+                               32,
+                               3
+                           ),
+                           (
+                               32,
+                               13
+                           ),
+                           (
+                               32,
+                               15
+                           ),
+                           (
+                               32,
+                               18
+                           ),
+                           (
+                               32,
+                               19
+                           ),
+                           (
+                               32,
+                               22
+                           ),
+                           (
+                               32,
+                               27
+                           ),
+                           (
+                               32,
+                               28
+                           ),
+                           (
+                               32,
+                               29
+                           ),
+                           (
+                               32,
+                               31
+                           ),
+                           (
+                               32,
+                               32
+                           ),
+                           (
+                               32,
+                               33
+                           ),
+                           (
+                               32,
+                               34
+                           ),
+                           (
+                               32,
+                               35
+                           ),
+                           (
+                               32,
+                               37
+                           ),
+                           (
+                               32,
+                               38
+                           ),
+                           (
+                               32,
+                               43
+                           ),
+                           (
+                               32,
+                               44
                            );
 -- Courses Entries
 
