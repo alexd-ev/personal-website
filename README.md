@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 ## Overview
-My personal portfolio website project uses my portfolio local database, which contains data about me. Specifically, the website showcases my past experience, education, projects, skills, and courses. Utilises local hosting on a Javalin web server with Thymeleaf frontend (see https://github.com/alexd-ev/personal-website-aws for AWS hosting).
+My personal portfolio website project uses my portfolio local database, which contains data about me. Specifically, the website showcases my past experience, education, projects, skills, and courses. Utilises local hosting on a Javalin web server with Thymeleaf frontend (see [AWS Deployment](docs/aws-deployment.md) for AWS Elastic Compute Cloud (EC2) hosting).
 
 It runs a series of queries to do lookups to render the data on the website. Initially manually ran SQL scripts in a DBMS to create tables and insert values, but this can be modified to use Java to read CSV files and create tables and insert values in the database. The database is non volatile, so new contact form submissions are persistent and can be viewed in a DBMS.
 
