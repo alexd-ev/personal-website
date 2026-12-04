@@ -5,10 +5,10 @@ My personal portfolio website project uses my portfolio local database, which co
 It runs a series of queries to do lookups to render the data on the website. Initially manually ran SQL scripts in a DBMS to create tables and insert values, but this can be modified to use Java to read CSV files and create tables and insert values in the database. The database is non volatile, so new contact form submissions are persistent and can be viewed in a DBMS.
 
 ### Homepage
-![Homepage Screenshot](src/main/resources/public/images/homepage.png)
+![Homepage Screenshot](images/homepage.png)
 
 ### Contact Page
-![Contact page Screenshot](src/main/resources/public/images/contact-page.png)
+![Contact page Screenshot](images/contact-page.png)
 
 ## Technical Specification
 To open the website, [JRE 25+](https://jdk.java.net/java-se-ri/25) is required. If an earlier version must be used, then build and run the code as below, though this requires the full JDK. Download the latest released `alexds-personal-website-1.3.0.zip` archive found here: https://github.com/alexd-ev/personal-website/releases/latest. Extract the files then run the application using Java by running this command in a terminal:
