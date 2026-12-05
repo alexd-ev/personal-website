@@ -54,6 +54,10 @@ personal-website/
 │   ├── AboutMe.db                          - SQLite database
 │   ├── *.csv                               - Exported tables
 │   └── *.sql                               - Setup tables scripts
+├── docs/
+│   └── aws-deployment.md                   - AWS Deployment documentation
+├── images/
+│   └── *.png                               - Web page screenshots
 ├── src/main/
 │   ├── java/com/alexd/app/
 │   │   └── *.java                          - Java source files
