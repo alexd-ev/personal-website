@@ -100,9 +100,20 @@ aws ec2 associate-address \
 ```
 
 ## Customising Instance
-Set the private key permissions to read only for owners only, then copy the Public IPv4 DNS address of the running instance and SSH into it by running this command in a terminal:
+Set the private key permissions to read only for owners only for SSH:
+#### macOS/Linux
 ```bash
-ssh -i path/to/private_key_file/name.pem ubuntu@<public_dns_address>
+chmod 400 "/path/to/private/key/file.pem"
+```
+#### Windows
+```bash
+icacls "C:\path\to\private\key\file.pem" /reset
+icacls "C:\path\to\private\key\file.pem" /grant:r "$($env:username):(r)"
+icacls "C:\path\to\private\key\file.pem" /inheritance:r
+```
+Then copy the Public IPv4 DNS address of the running instance and SSH into it by running this command in a terminal:
+```bash
+ssh -i "/path/to/private/key/file.pem" ubuntu@<public_instance_public_dns_address>
 ```
 
 Once inside the instance, update the package list and upgrade core linux components:
@@ -116,7 +127,7 @@ sudo apt install default-jdk -y
 ```
 Test the Javalin web server by first downloading the released `alexds-personal-website-1.3.0.zip` archive found here: https://github.com/alexd-ev/personal-website/releases/latest. Then copy the archive from your host machine to the instance's default home directory using SCP:
 ```bash
-scp -i path/to/private_key_file/name.pem alexds-personal-website-1.3.0.zip ubuntu@<public_dns_address>:
+scp -i "/path/to/private/key/file.pem" alexds-personal-website-1.3.0.zip ubuntu@<public_instance_public_dns_address>:
 ```
 Back to the instance, extract the files using `unzip`:
 ```bash
