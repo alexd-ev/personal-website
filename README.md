@@ -69,6 +69,8 @@ personal-website/
 │       │       └── *.png                   - Project images
 │       └── templates/
 │           └── *.html                      - User interface markup
+├── src/test/
+│   └── TestContactSubmit.java              - Java contact submission tests 
 ├── target/                                 - Generated build directory
 ├── .gitignore                              - Ignore maven files
 ├── LICENSE                                 - GPL-3.0 licence
@@ -102,7 +104,7 @@ devcontainer exec --workspace-folder . mvn exec:java
 ```
 Go to: http://localhost:7001/
 
-# Packaging the Code
+## Packaging the Code and Running Tests
 Package via IDE or run:
 ```bash
 mvn package
