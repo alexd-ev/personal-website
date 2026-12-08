@@ -11,13 +11,13 @@ It runs a series of queries to do lookups to render the data on the website. Ini
 ![Contact page Screenshot](images/contact-page.png)
 
 ## Technical Specification
-To open the website, [JRE 25+](https://jdk.java.net/java-se-ri/25) is required. If an earlier version must be used, then build and run the code as below, though this requires the full JDK. Download the latest released `alexds-personal-website-1.3.0.zip` archive found here: https://github.com/alexd-ev/personal-website/releases/latest. Extract the files then run the application using Java by running this command in a terminal:
+To open the website, [JRE 25+](https://jdk.java.net/java-se-ri/25) is required. Download the latest released `alexds-personal-website-1.3.0.zip` archive found here: https://github.com/alexd-ev/personal-website/releases/latest. Extract the files then run the application using Java by running this command in a terminal:
 ```bash
 java --enable-native-access=ALL-UNNAMED -jar alexds-personal-website-1.3.0.jar
 ```
 Go to: http://localhost:7001/
 
-To build and run the code locally, [JDK 25+](https://jdk.java.net/java-se-ri/25) is required. If an earlier version must be used, replace the `void main()` signature with `public static void main(String[] args)` in `src/main/java/com/alexd/app/App.java:24`. And change the `<maven.compiler.release>` value to the installed version in `pom.xml:15`. If using most IDE Maven plugins, the libraries should automatically downloaded. Then can build and run from IDE. Otherwise, [Maven](https://maven.apache.org/install.html) is required to download the libraries, build and run the application (see [Building and Running the code Locally](#locally)).
+To build and run the code locally, [JDK 25+](https://jdk.java.net/java-se-ri/25) is required. If using most IDE Maven plugins, the libraries should automatically downloaded. Then can build and run from IDE. Otherwise, [Maven](https://maven.apache.org/install.html) is required to download the libraries, build and run the application (see [Building and Running the code Locally](#locally)).
 
 To build and run the code remotely, [Docker Engine](https://docs.docker.com/engine/install/) is required. If using most IDE dev container plugins, can open the remote Dev Container and run from IDE. Otherwise, the [Dev Container CLI](https://github.com/devcontainers/cli) is required. (see [Building and Running the code Remotely](#remotely-using-a-dev-container)).
 

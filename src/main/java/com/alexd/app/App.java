@@ -21,7 +21,7 @@ public class App {
      * The method configures the embedded server, route mappings, and error
      * handling.
      */
-    void main() {
+    public static void main(String[] args) {
         Javalin.create(config -> {
             config.registerPlugin(new RouteOverviewPlugin(pluginConfig -> {
                 pluginConfig.path = "/help/routes";
