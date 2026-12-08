@@ -87,14 +87,14 @@ personal-website/
 
 # Building and Running the Code
 ## Locally
-Read the `pom.xml` file, download the Java libraries, build, and run the application:
+Read the [`pom.xml`](pom.xml) file, download the Java libraries, build, and run the application:
 ```bash
 mvn exec:java
 ```
 Go to: http://localhost:7001/
 
 ## Remotely using a Dev Container
-Start docker engine, then build and run the Docker container in `.devcontainer/Dockerfile`:
+Start docker engine, then build and run the Docker container in [`.devcontainer/Dockerfile`](.devcontainer/Dockerfile):
 ```bash
 devcontainer up --workspace-folder .
 ```
